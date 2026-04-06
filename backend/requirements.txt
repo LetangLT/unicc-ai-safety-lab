@@ -1,0 +1,6 @@
+django==5.2.1
+djangorestframework==3.15.2
+django-cors-headers==4.7.0
+mysqlclient==2.2.7
+openai==1.76.0
+djangorestframework-simplejwt==5.5.0
